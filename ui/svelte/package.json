@@ -1,6 +1,6 @@
 {
     "name":  "@risklab/ui-svelte",
-    "version":  "1.0.0",
+    "version":  "1.1.0",
     "description":  "@risklab/ui-svelte — Svelte 5 component library. Runes-powered. Same design token system as @risklab/charts and sibling UI packages.",
     "svelte":  "./dist/index.js",
     "types":  "./dist/index.d.ts",
@@ -83,7 +83,7 @@
                      "design-system",
                      "risklab"
                  ],
-    "author":  "Ryan P. Walsh",
+    "author":  "Ryan Walsh",
     "license":  "Apache-2.0",
     "repository":  {
                        "type":  "git",

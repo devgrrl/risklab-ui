@@ -1,6 +1,6 @@
 {
     "name": "@risklab/ui-react",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "type": "module",
     "description": "Composable React components for accessible analytical applications, data-heavy workflows, and technical tools.",
     "main": "dist/cjs/index.js",
@@ -115,7 +115,7 @@
         "open-source",
         "risklab"
     ],
-    "author": "Ryan P. Walsh",
+    "author": "Ryan Walsh",
     "license": "Apache-2.0",
     "repository": {
         "type": "git",

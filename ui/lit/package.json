@@ -1,6 +1,6 @@
 {
     "name":  "@risklab/ui-lit",
-    "version":  "1.0.0",
+    "version":  "1.1.0",
     "type":  "module",
     "description":  "@risklab/ui-lit — Lit 3 Web Component library. Reactive properties + Shadow DOM. Same design tokens as @risklab/charts and sibling UI packages.",
     "main":  "dist/cjs/index.js",
@@ -86,7 +86,7 @@
                      "design-system",
                      "risklab"
                  ],
-    "author":  "Ryan P. Walsh",
+    "author":  "Ryan Walsh",
     "license":  "Apache-2.0",
     "repository":  {
                        "type":  "git",

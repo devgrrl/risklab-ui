@@ -1,6 +1,6 @@
 {
     "name":  "@risklab/ui",
-    "version":  "1.0.0",
+    "version":  "1.1.0",
     "type":  "module",
     "description":  "@risklab/ui - Standalone vanilla Web Component UI library. Root install for the no-framework package surface.",
     "main":  "dist/cjs/index.js",
@@ -104,7 +104,7 @@
                      "design-system",
                      "risklab"
                  ],
-    "author":  "Ryan P. Walsh",
+    "author":  "Ryan Walsh",
     "license":  "Apache-2.0",
     "repository":  {
                        "type":  "git",

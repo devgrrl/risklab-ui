@@ -1,6 +1,6 @@
 {
     "name":  "@risklab/ui-vue",
-    "version":  "1.0.0",
+    "version":  "1.1.0",
     "type":  "module",
     "description":  "@risklab/ui-vue — Vue 3 component library. Composition API + render functions. Same design token system as @risklab/charts and @risklab/ui-react.",
     "main":  "dist/cjs/index.js",
@@ -85,7 +85,7 @@
                      "design-system",
                      "risklab"
                  ],
-    "author":  "Ryan P. Walsh",
+    "author":  "Ryan Walsh",
     "license":  "Apache-2.0",
     "repository":  {
                        "type":  "git",
