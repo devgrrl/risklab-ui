@@ -23,44 +23,44 @@
                                    "require":  "./dist/cjs/auto.js"
                                },
                     "./theme":  {
-                                    "types":  "./dist/types/theme.d.ts",
-                                    "import":  "./dist/esm/theme.js",
-                                    "require":  "./dist/cjs/theme.js"
+                                    "types":  "./dist/types/theme/index.d.ts",
+                                    "import":  "./dist/esm/theme/index.js",
+                                    "require":  "./dist/cjs/theme/index.js"
                                 },
                     "./layout":  {
-                                     "types":  "./dist/types/layout.d.ts",
-                                     "import":  "./dist/esm/layout.js",
-                                     "require":  "./dist/cjs/layout.js"
+                                     "types":  "./dist/types/layout/index.d.ts",
+                                     "import":  "./dist/esm/layout/index.js",
+                                     "require":  "./dist/cjs/layout/index.js"
                                  },
                     "./inputs":  {
-                                     "types":  "./dist/types/inputs.d.ts",
-                                     "import":  "./dist/esm/inputs.js",
-                                     "require":  "./dist/cjs/inputs.js"
+                                     "types":  "./dist/types/inputs/index.d.ts",
+                                     "import":  "./dist/esm/inputs/index.js",
+                                     "require":  "./dist/cjs/inputs/index.js"
                                  },
                     "./data-display":  {
-                                           "types":  "./dist/types/data-display.d.ts",
-                                           "import":  "./dist/esm/data-display.js",
-                                           "require":  "./dist/cjs/data-display.js"
+                                           "types":  "./dist/types/data-display/index.d.ts",
+                                           "import":  "./dist/esm/data-display/index.js",
+                                           "require":  "./dist/cjs/data-display/index.js"
                                        },
                     "./feedback":  {
-                                       "types":  "./dist/types/feedback.d.ts",
-                                       "import":  "./dist/esm/feedback.js",
-                                       "require":  "./dist/cjs/feedback.js"
+                                       "types":  "./dist/types/feedback/index.d.ts",
+                                       "import":  "./dist/esm/feedback/index.js",
+                                       "require":  "./dist/cjs/feedback/index.js"
                                    },
                     "./navigation":  {
-                                         "types":  "./dist/types/navigation.d.ts",
-                                         "import":  "./dist/esm/navigation.js",
-                                         "require":  "./dist/cjs/navigation.js"
+                                         "types":  "./dist/types/navigation/index.d.ts",
+                                         "import":  "./dist/esm/navigation/index.js",
+                                         "require":  "./dist/cjs/navigation/index.js"
                                      },
                     "./surfaces":  {
-                                       "types":  "./dist/types/surfaces.d.ts",
-                                       "import":  "./dist/esm/surfaces.js",
-                                       "require":  "./dist/cjs/surfaces.js"
+                                       "types":  "./dist/types/surfaces/index.d.ts",
+                                       "import":  "./dist/esm/surfaces/index.js",
+                                       "require":  "./dist/cjs/surfaces/index.js"
                                    },
                     "./utils":  {
-                                    "types":  "./dist/types/utils.d.ts",
-                                    "import":  "./dist/esm/utils.js",
-                                    "require":  "./dist/cjs/utils.js"
+                                    "types":  "./dist/types/utils/index.d.ts",
+                                    "import":  "./dist/esm/utils/index.js",
+                                    "require":  "./dist/cjs/utils/index.js"
                                 },
                     "./workbench":  {
                                         "types":  "./dist/types/workbench/index.d.ts",
