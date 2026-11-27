@@ -3,11 +3,11 @@
 RiskLab UI is the split-repo home for RiskLab's application-shell and UI
 packages. This repo owns the shared UI primitives, analytical application shells,
 and the framework adapters that sit under the public demo site at
-`https://devgrrl.github.io/rpwalsh.github.io/`.
+`https://devgrrl.github.io/`.
 
 ![RiskLab UI component catalog showing the live-themed Button component with variant properties and markup](docs/screenshots/catalog.png)
 
-Live demo: [devgrrl.github.io/rpwalsh.github.io/?view=all](https://devgrrl.github.io/rpwalsh.github.io/?view=all)
+Live demo: [devgrrl.github.io/?view=all](https://devgrrl.github.io/?view=all)
 
 ## Packages
 
@@ -27,7 +27,7 @@ Live demo: [devgrrl.github.io/rpwalsh.github.io/?view=all](https://devgrrl.githu
 
 ## Quick links
 
-- Live demos: `https://devgrrl.github.io/rpwalsh.github.io/`
+- Live demos: `https://devgrrl.github.io/`
 - Getting started: [docs/getting-started.md](docs/getting-started.md)
 - Design-system guidance: [docs/design-system-integration.md](docs/design-system-integration.md)
 - Security reporting: [SECURITY.md](SECURITY.md)
